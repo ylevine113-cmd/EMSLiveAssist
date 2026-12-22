@@ -1,5 +1,5 @@
 // Cache only the static app shell. No patient entries, reports, or recordings.
-const CACHE='ems-live-assist-shell-v57-whisper';
+const CACHE='ems-live-assist-shell-v58-whisper';
 const HOME=new URL('./',self.registration.scope).href;
 const INDEX=new URL('index.html',HOME).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll([INDEX,new URL("speech-worker.js",HOME).href])).then(()=>self.skipWaiting())));
