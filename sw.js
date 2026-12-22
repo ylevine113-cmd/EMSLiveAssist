@@ -1,5 +1,5 @@
 // Cache only the static app shell. No patient entries, reports, or recordings.
-const CACHE='ems-live-assist-shell-v53-voice';
+const CACHE='ems-live-assist-shell-v54-mic';
 const HOME=new URL('./',self.registration.scope).href;
 const INDEX=new URL('index.html',HOME).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll([INDEX])).then(()=>self.skipWaiting())));
