@@ -45,7 +45,7 @@
 <style>.reviewVoice{border-top:1px solid #ddd;margin-top:12px;overflow-wrap:anywhere}.reviewVoice button{min-height:48px;background:#e5eff9;color:#123557;border:1px solid #a3bdd5;border-radius:10px;padding:8px;margin:4px;font-weight:700}</style></head>
 <body>
 <div class="outer">
-  <div class="mast"><div class="brand"><div class="brandmark">+</div><div><div class="brand-name">FIELD RESPONSE <span style="color:#f37b35">/</span> מענה בשטח</div><div class="brand-sub">Bilingual EMS field guidance concept</div></div></div><div class="top-tag">INTERACTIVE PROTOTYPE · VERSION 5.4 · VOICE DEMO</div></div>
+  <div class="mast"><div class="brand"><div class="brandmark">+</div><div><div class="brand-name">FIELD RESPONSE <span style="color:#f37b35">/</span> מענה בשטח</div><div class="brand-sub">Bilingual EMS field guidance concept</div></div></div><div class="top-tag">INTERACTIVE PROTOTYPE · VERSION 5.5 · VOICE DEMO</div></div>
   <div class="layout"><main class="phone-shell">
     <header class="apphead"><div class="apphead-line"><div class="app-title"><span aria-hidden="true">✚</span><span id="appName">EMS Field Assistant</span></div><div class="language" aria-label="Language selector"><button id="btnEN" class="selected" type="button">EN</button><button id="btnHE" type="button">עברית</button></div></div><div style="display:flex;gap:8px;padding:10px 16px;flex-wrap:wrap"><button class="btn light tiny" id="newCallBtn" type="button">＋ New Call</button><button class="btn light tiny" id="historyBtn" type="button">☷ Call History</button></div><div class="appsub" data-i18n="tagline">One next step. Clearer decisions. Easier documentation.</div><div class="demo-ribbon" data-i18n="disclaimer">CONCEPT DEMO ONLY · Historical 2019 protocol reference. Not validated or approved for real patient care.</div></header>
     <div class="appbody">
@@ -69,18 +69,18 @@
         <div id="priorityPanel" class="priority-panel review" aria-live="polite"><div class="priority-head" id="priorityTitle"></div><p id="priorityReason"></p></div>
         <div id="alsAlert" class="alert hide" role="alert"><h3><span>⚠</span> <span data-i18n="alsRequest">REQUEST ALS / CONTACT DISPATCH</span></h3><p id="alsReason"></p><button type="button" id="contactedALS" class="btn full" data-i18n="markALS">Mark dispatch contacted</button><div id="alsContactTime" class="note" style="text-align:start"></div></div>
         <section class="timerbox" id="liveSpeech"><h3 data-i18n="liveVoice">Live transcription</h3><label class="check"><input type="checkbox" id="recordConsent"/><span data-i18n="recordConsent">I have the required authorization to make an incident recording. No unnecessary patient identifiers will be recorded.</span></label>
-<audio id="clip54" controls hidden controlslist="nodownload" style="width:100%"></audio>
+<div class="timerdesc" data-i18n="info55">Fictional tests only · First use downloads Whisper. Review all speech and numbers.</div><button class="btn light full" id="prepare55" data-i18n="prep55">Prepare offline model</button><div id="status55" role="status"></div><button class="btn light full" id="retry55" data-i18n="retry55">Transcribe clip</button><audio id="clip54" controls hidden controlslist="nodownload" style="width:100%"></audio>
 <button class="btn dark full spaced" id="listen" type="button"></button><div role="status" id="speechStatus"></div>
 <p class="timerdesc" data-i18n="reviewHint"></p><details><summary data-i18n="manualVoice"></summary><textarea autocomplete="off" dir="auto" style="width:100%" id="speechText"></textarea><button class="btn light full" id="reviewSpeech" data-i18n="extractVoice"></button></details><div id="speechQueue"></div></section>
 <div class="action"><div class="action-tag" data-i18n="nextAction">NEXT ACTION</div><h2 id="currentAction"></h2><p class="steptext" id="stepCounter"></p><button type="button" id="nextActionBtn" class="btn full"><span data-i18n="doneNext">Done · Next step</span> <span>→</span></button><button type="button" id="worseBtn" class="btn smallaction full"><span>⚠</span><span data-i18n="patientWorse">Patient worse</span></button></div>
         <section id="strokePanel" class="stroke-panel hide" aria-label="BE-FAST"></section><div id="assessmentGuide" class="assessment-guide hide" aria-live="polite"></div><div class="collapse" id="vitalsToggle" role="button" tabindex="0" aria-expanded="true"><div><strong data-i18n="vitalsTitle">＋ Vital signs (optional)</strong><div><small data-i18n="vitalsSubtitle">Save repeated readings with timestamps</small></div></div><span id="vitalsChevron">⌃</span></div>
         <div id="vitalsPanel" class="vitals"><div class="grid2">
-          <div class="vital-card" id="statusSpo"><label for="spo">SpO₂ <small class="unit">%</small></label><input type="number" id="spo" min="0" max="100" inputmode="decimal"><div class="status" id="statusLabelSpo"></div></div>
-          <div class="vital-card" id="statusPulse"><label for="pulse" data-i18n="pulse">Pulse / min</label><input type="number" id="pulse" inputmode="decimal"><div class="status" id="statusLabelPulse"></div></div>
-          <div class="vital-card" id="statusSys"><label for="sys" data-i18n="bpSys">BP systolic</label><input type="number" id="sys" inputmode="decimal"><div class="status" id="statusLabelSys"></div></div>
+          <div class="vital-card" id="statusSpo"><label for="spo">SpO₂ <small class="unit">%</small></label><input type="number" id="spo" min="0" max="100" inputmode="decimal"><div id="hintspo"></div><div class="status" id="statusLabelSpo"></div></div>
+          <div class="vital-card" id="statusPulse"><label for="pulse" data-i18n="pulse">Pulse / min</label><input type="number" id="pulse" inputmode="decimal"><div id="hintpulse"></div><div class="status" id="statusLabelPulse"></div></div>
+          <div class="vital-card" id="statusSys"><label for="sys" data-i18n="bpSys">BP systolic</label><input type="number" id="sys" inputmode="decimal"><div id="hintbp"></div><div class="status" id="statusLabelSys"></div></div>
           <div class="vital-card" id="statusDia"><label for="dia" data-i18n="bpDia">BP diastolic</label><input type="number" id="dia" inputmode="decimal"><div class="status" id="statusLabelDia"></div></div>
-          <div class="vital-card" id="statusRR"><label for="rr" data-i18n="rr">Respirations / min</label><input type="number" id="rr" inputmode="decimal"><div class="status" id="statusLabelRR"></div></div>
-          <div class="vital-card" id="statusGlucose"><label for="glucose" data-i18n="glucose">Glucose mg/dL</label><input type="number" id="glucose" inputmode="decimal" placeholder="—"><div class="status" id="statusLabelGlucose"></div></div>
+          <div class="vital-card" id="statusRR"><label for="rr" data-i18n="rr">Respirations / min</label><input type="number" id="rr" inputmode="decimal"><div id="hintrr"></div><div class="status" id="statusLabelRR"></div></div>
+          <div class="vital-card" id="statusGlucose"><label for="glucose" data-i18n="glucose">Glucose mg/dL</label><input type="number" id="glucose" inputmode="decimal" placeholder="—"><div id="hintglucose"></div><div class="status" id="statusLabelGlucose"></div></div>
         </div>
           <div class="vital-foot" id="rangeNotice"></div><div class="context-note" id="trendNotice"></div><div class="field"><label for="vitalTime" data-i18n="timeOptional">Measurement time (optional)</label><input id="vitalTime" autocomplete="off" placeholder="Auto timestamp when saved" /></div>
           <button class="btn dark full spaced" type="button" id="saveVitals" data-i18n="saveVitals">＋ Save readings and time</button><div class="saved-list" id="savedReadings"></div>
@@ -271,13 +271,13 @@ function extractSpeech(input){
  }
  return found.filter(x=>found.filter(y=>y.k===x.k).length===1);
 }
-function drawSpeech(){
+function drawSpeech(){hints55();
  $('listen').textContent=capture?sayUI('■ Stop recording','■ עצור הקלטה'):sayUI('🎙 Start recording','🎙 התחל הקלטה');
  $('listen').style.background=capture?'#ac2738':'#15263d';
 
- $('speechQueue').innerHTML=pending.map(p=>'<article class="reviewVoice"><b>'+escapeHTML(p.t)+'</b><p dir="auto">'+escapeHTML(p.text)+'</p>'+p.fields.map((x,i)=>'<button type="button" data-apply="'+p.id+'" data-n="'+i+'">'+sayUI('Confirm','אישור')+' · '+escapeHTML(x.label)+' '+(/^(bp|age|rr|pulse|spo|glucose)$/.test(x.k)?escapeHTML(x.v):'')+'</button>').join('')+'<button data-notevoice="'+p.id+'">'+sayUI('Edit as note','ערוך כהערה')+'</button><button data-dropvoice="'+p.id+'">'+sayUI('Dismiss','סגור')+'</button></article>').join('');
+ $('speechQueue').innerHTML=pending.map(p=>'<article class="reviewVoice"><b>'+escapeHTML(p.t)+'</b><p dir="auto">'+escapeHTML(p.text)+'</p>'+p.fields.map((x,i)=>'<button type="button" data-apply="'+p.id+'" data-n="'+i+'">'+sayUI('Confirm','אישור')+' · '+escapeHTML(x.label)+' '+(/^(bp|age|rr|pulse|spo|glucose)$/.test(x.k)?escapeHTML(x.v):'')+'</button>').join('')+'<button data-notevoice="'+p.id+'">'+sayUI('Edit as note','ערוך כהערה')+'</button><button data-dropvoice="'+p.id+'">'+sayUI('Hide suggestions','הסתר הצעות')+'</button></article>').join('');
 }
-function queueSpeech(raw){const text=raw.trim();if(!text)return;pending.push({id:++speechId,t:localTime(),text,fields:extractSpeech(text)});drawSpeech()}
+function queueSpeech(raw){const text=raw.trim();if(!text)return;const draft=$('clinicalNote');draft.value=[draft.value,text].filter(Boolean).join(' ');pending.push({id:++speechId,t:localTime(),text,fields:extractSpeech(text)});drawSpeech()}
 function applySpeech(p,i){
  const x=p.fields[i];if(!x)return;
  const {k,v}=x;
@@ -285,7 +285,9 @@ function applySpeech(p,i){
  const data=k==='bp'?Object.fromEntries(['sys','dia'].map((key,j)=>[key,v.split('/')[j]])):{[k]:v};
  
  
- UI.readingList.push({t:p.t,spo:'',pulse:'',sys:'',dia:'',rr:'',glucose:'',...data});
+ if(Object.keys(data).some(id=>$(id).value)&&!confirm(sayUI('Replace the displayed value?','להחליף את הערך המוצג?')))return;
+ for(const id in data)$(id).value=data[id];
+ p.fields.splice(i,1);render();drawSpeech();$('speechStatus').textContent=sayUI('Review all vitals and measurement time, then Save readings.','בדוק מדדים ושעת מדידה ואז שמור.');return;
  }else if(['F','A','S'].includes(k)){
  const r=currentStrokeRound();if(r.findings[k]){if(!confirm(sayUI('Start a new reassessment to preserve previous findings?','להתחיל הערכה חוזרת ולשמור את הממצאים הקודמים?')))return;strokeState.rounds.push({findings:{}})}
  currentStrokeRound().findings[k]={status:'abnormal',details:[v],t:p.t};strokeState.selected=k;
@@ -300,8 +302,80 @@ function applySpeech(p,i){
 }
 $('speechQueue').onclick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;const p=pending.find(a=>a.id===Number(d.apply||d.notevoice||d.dropvoice));if(!p)return;
  if(d.apply)return applySpeech(p,+d.n);
- if(d.notevoice){$('clinicalNote').value=[$('clinicalNote').value,p.text].filter(Boolean).join(' ');$('clinicalNote').focus()}
+ if(d.notevoice){$('clinicalNote').focus();return}
  pending=pending.filter(a=>a!==p);drawSpeech()};
+let worker55,ready55=false,busy55=false,backlog55=[],file55=null,loading55=false;
+function status55(en,he){$('status55').textContent=sayUI(en,he)}
+function failed55(){
+ worker55?.terminate();worker55=null;ready55=busy55=loading55=false;backlog55=[];
+ status55('Local model failed. Check internet and device memory. Retry with Prepare.','טעינת המודל נכשלה. בדוק חיבור וזיכרון ונסה שוב.')
+}
+function prepare55(){
+ if(worker55)return;
+ try{
+ status55('Downloading local speech model…','מוריד מודל תמלול מקומי…');
+ const w=worker55=new Worker('./speech-worker.js',{type:'module'});
+ w.onerror=()=>{if(w===worker55)failed55()};
+ w.onmessage=({data})=>{
+ if(w!==worker55)return;
+ if(data.error)return failed55();
+ if(data.ready){ready55=true;status55('Model ready','המודל מוכן');pump55();return}
+ busy55=false;
+ if(data.generation===audioGeneration&&$('recordConsent').checked&&data.text.trim())queueSpeech(data.text);
+ pump55()
+ }
+ }catch{failed55()}
+}
+function pump55(){
+ if(!ready55||busy55)return;
+ const item=backlog55.shift();
+ if(!item){status55(capture?'Listening locally':'Finished · check draft and suggestions',capture?'מקשיב מקומית':'הסתיים · בדוק טיוטה והצעות');return}
+ busy55=true;status55('Transcribing on device…','מתמלל במכשיר…');worker55.postMessage(item,[item.samples.buffer])
+}
+function add55(samples,generation){
+ if(generation!==audioGeneration||!worker55||samples.length<3200)return;
+ let power=0;for(const x of samples)power+=x*x;if(power/samples.length<0.000001)return;
+ if(backlog55.length>=60){$('speechStatus').textContent=sayUI('Device falling behind. Some audio skipped.','המכשיר איטי. חלק מהשמע דולג.');return}
+ backlog55.push({samples,generation});pump55()
+}
+function tap55(c){
+ const ac=c.ctx;
+ if(!ac||ac.state!=='running'||ac.sampleRate!==16000)throw Error('audio');
+ const input=ac.createMediaStreamSource(c.stream),node=ac.createScriptProcessor(4096,1,1);
+ let blocks=[],size=0;
+ function flush(){
+ const buf=new Float32Array(size);let pos=0;for(const block of blocks){buf.set(block,pos);pos+=block.length}
+ blocks=[];size=0;add55(buf,c.generation)
+ }
+ node.onaudioprocess=e=>{if(capture!==c)return;const b=e.inputBuffer.getChannelData(0).slice();blocks.push(b);size+=b.length;if(size>=96000)flush()};
+ input.connect(node);node.connect(ac.destination);
+ c.endTap=keep=>{node.onaudioprocess=null;input.disconnect();node.disconnect();if(keep)flush()};
+ prepare55()
+}
+$('prepare55').onclick=prepare55;
+$('retry55').onclick=async()=>{
+ if(capture||busy55||loading55||backlog55.length||!$('recordConsent').checked)return status55('Stop, confirm authorization and wait for processing.','עצור, אשר הרשאה והמתן לסיום העיבוד.');
+ const file=file55||UI.recordingBlob;if(!file)return status55('Record or attach a test clip first.','הקלט או צרף קטע בדיקה.');
+ if(!ready55){prepare55();return}
+ if(!confirm(sayUI('Transcribe this clip? Repeating may duplicate suggestions.','לתמלל את הקטע? פעולה חוזרת עשויה ליצור כפילויות.')))return;
+ const g=audioGeneration;loading55=true;
+ try{
+ const ctx=new OfflineAudioContext(1,16000,16000),buf=await ctx.decodeAudioData(await file.arrayBuffer());
+ if(g!==audioGeneration)return;
+ const pcm=buf.getChannelData(0);for(let i=0;i<pcm.length;i+=240000)add55(pcm.slice(i,i+240000),g);
+ pump55()
+ }catch{status55('Cannot decode this clip.','לא ניתן לפענח את הקטע.')}finally{loading55=false}
+};
+function hints55(){
+ for(const k of ['bp','pulse','spo','rr','glucose']){
+ const box=$('hint'+k);box.innerHTML='';
+ for(const p of pending)for(const [i,x] of p.fields.entries())if(x.k===k){
+ box.innerHTML+='<button type="button" class="btn light full" style="min-height:48px" data-apply="'+p.id+'" data-n="'+i+'">'+sayUI('Use ','העבר ')+escapeHTML(x.v)+' · '+p.t.slice(-5)+'</button>'
+ }
+ box.onclick=$('speechQueue').onclick
+ }
+}
+
 let capture=null,clip=null;
 function clearClip(){
  if(clip){const player=$('clip54');player.pause();player.removeAttribute('src');player.load();player.hidden=true;URL.revokeObjectURL(clip);clip=null}
@@ -309,8 +383,8 @@ function clearClip(){
 function stopSpeech(clear=false){
  const c=capture;capture=null;const old=listener;listener=null;
  if(old)try{old.abort()}catch{}
- if(c){c.keep=!clear;try{if(c.rec?.state==='recording')c.rec.stop()}catch{}c.stream?.getTracks().forEach(t=>t.stop())}
- if(clear){pending=[];$('speechText').value='';clearClip()}
+ if(c){c.endTap?.(!clear);c.ctx?.close().catch(()=>{});c.keep=!clear;try{if(c.rec?.state==='recording')c.rec.stop()}catch{}c.stream?.getTracks().forEach(t=>t.stop())}
+ if(clear){file55=null;backlog55=[];if(busy55){worker55?.terminate();worker55=null;ready55=busy55=false} $('status55').textContent='';pending=[];$('speechText').value='';clearClip()}
  $('speechStatus').textContent=c&&!clear?sayUI('Stopped','נעצר'):'';drawSpeech()
 }
 function localSpeech(c){
@@ -336,19 +410,20 @@ $('listen').onclick=async()=>{
  if(!$('recordConsent').checked){msg.textContent=T().recordNeedConsent;return}
  if(UI.recognition){msg.textContent=sayUI('Stop dictation first','עצור הכתבה תחילה');return}
  if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){msg.textContent=sayUI('Recording unavailable. Open in Chrome over HTTPS.','הקלטה אינה זמינה. פתח בכרום דרך HTTPS.');return}
- const c={generation:++audioGeneration};capture=c;drawSpeech();msg.textContent=sayUI('Waiting for microphone permission…','ממתין לאישור מיקרופון…');
+ if(busy55||loading55||backlog55.length){msg.textContent=sayUI('Wait for transcription to finish.','המתן לסיום התמלול.');return}
+ const c={generation:++audioGeneration};try{c.ctx=new AudioContext({sampleRate:16000});c.ctx.resume().catch(()=>{})}catch{}capture=c;drawSpeech();msg.textContent=sayUI('Waiting for microphone permission…','ממתין לאישור מיקרופון…');
  try{
  const stream=await navigator.mediaDevices.getUserMedia({audio:true});
  if(capture!==c){stream.getTracks().forEach(t=>t.stop());return}
- c.stream=stream;clearClip();const rec=c.rec=new window.MediaRecorder(stream),chunks=[];
+ c.stream=stream;file55=null;clearClip();const rec=c.rec=new window.MediaRecorder(stream),chunks=[];
  rec.ondataavailable=e=>{if(e.data?.size)chunks.push(e.data)};
  rec.onstop=()=>{
  if(capture===c)stopSpeech();
  if(!capture&&c.keep&&audioGeneration===c.generation&&chunks.length){
- clearClip();clip=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType||'audio/webm'}));$('clip54').src=clip;$('clip54').hidden=false;
+ clearClip();file55=new Blob(chunks,{type:rec.mimeType||'audio/webm'});clip=URL.createObjectURL(file55);$('clip54').src=clip;$('clip54').hidden=false;
  }};
  rec.onerror=()=>{if(capture===c){stopSpeech();msg.textContent=sayUI('Recording interrupted. Retry.','ההקלטה הופסקה. נסה שוב.')}};
- rec.start(1000);msg.textContent=sayUI('Recording audio · checking local transcription','מקליט · בודק תמלול מקומי');localSpeech(c)
+ rec.start(1000);msg.textContent=sayUI('Recording audio · checking local transcription','מקליט · בודק תמלול מקומי');try{tap55(c)}catch{localSpeech(c)}
  }catch(e){
  if(capture!==c)return;stopSpeech();
  msg.textContent=e.name==='NotAllowedError'?sayUI('Microphone blocked. In Chrome, open site permissions → Microphone → Allow. Also check Android permissions for Chrome.','המיקרופון חסום. אפשר מיקרופון בהגדרות האתר ובהרשאות כרום במכשיר.'):sayUI('Cannot record. Check microphone and close other recording apps. ','בדוק מיקרופון וסגור אפליקציות הקלטה אחרות. ')+e.name
@@ -361,9 +436,11 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSpeech(
 for(const key of ['btnEN','btnHE'])$(key).addEventListener('click',drawSpeech);
 drawSpeech();
 
-Object.assign(en,{liveVoice:'Recording · 5.4 demo',manualVoice:'Type or paste a transcript',extractVoice:'Find suggestions',reviewHint:'Temporary audio clears on next recording or Finish. Confirm individual findings after checking the words and time. Vitals are logged at transcription time. Use digits. Unreviewed text clears on Finish. Local speech only.',record:'Audio only (no transcription)'});
-Object.assign(he,{liveVoice:'הקלטה · הדגמה 5.4',manualVoice:'הקלד או הדבק תמלול',extractVoice:'מצא הצעות',reviewHint:'השמע זמני ונמחק בהקלטה הבאה או בסיום. אשר כל ממצא לאחר בדיקת הטקסט והשעה. המדדים נרשמים בזמן התמלול. השתמש בספרות. טקסט שלא אושר נמחק בסיום. תמלול מקומי בלבד.',record:'הקלטה בלבד ללא תמלול'});
-$('newCallBtn').onclick=newCall;$('historyBtn').onclick=openHistory;$('historyBack').onclick=()=>setScreen(UI.screen);$('legacyClean').onclick=migrateLegacyHistory;$('historyList').onclick=e=>{const v=e.target.closest('[data-view-history]'),d=e.target.closest('[data-delete-history]');if(v)showHistoryPcr(Number(v.dataset.viewHistory));if(d&&confirm(UI.lang==='he'?'למחוק רשומה זו?':'Delete saved call?')){historyItems.splice(Number(d.dataset.deleteHistory),1);storeHistory();renderHistory();}};$('uploadAudio').onchange=e=>{const f=e.target.files?.[0];if(f){UI.recordingBlob=f;$('audioAttachment').textContent=T().uploadHelp+' '+f.name;render();}};$('btnEN').onclick=()=>{UI.lang='en';translate()};$('btnHE').onclick=()=>{UI.lang='he';translate()};document.querySelectorAll('#sexSelect button').forEach(b=>b.onclick=()=>{UI.sex=b.dataset.val;document.querySelectorAll('#sexSelect button').forEach(x=>x.classList.toggle('selected',x===b));$('pregnancyRow').classList.toggle('hide',UI.sex!=='female');if(UI.sex!=='female')$('pregnant').checked=false;render()});$('startBtn').onclick=()=>{callStarted=true;setScreen('live')};$('editPatient').onclick=()=>setScreen('profile');$('backProfile').onclick=()=>setScreen('profile');$('nextActionBtn').onclick=()=>{UI.deteriorated=false;UI.step=Math.min(UI.step+1,4);render()};$('worseBtn').onclick=()=>{UI.deteriorated=true;UI.alsaTime='';render()};$('contactedALS').onclick=()=>{UI.alsaTime=localTime();render()};$('vitalsToggle').onclick=()=>{let panel=$('vitalsPanel');panel.classList.toggle('hide');const expanded=!panel.classList.contains('hide');$('vitalsToggle').setAttribute('aria-expanded',String(expanded));$('vitalsChevron').textContent=expanded?'⌃':'⌄'};$('vitalsToggle').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('vitalsToggle').click()}};['spo','pulse','sys','dia','rr','glucose','patientAge','ageUnit','complaint','consciousness','clinicalConcern','pregnant'].forEach(id=>$(id).addEventListener('input',render));$('saveVitals').onclick=saveVitals;$('saveNoteBtn').onclick=addNote;$('dictateBtn').onclick=startDictation;$('recordBtn').disabled=true;$('downloadAudio').onclick=null;$('downloadAudio').disabled=true;$('notesLog').onclick=e=>{let b=e.target.closest('[data-remove-note]');if(b){UI.noteList.splice(Number(b.dataset.removeNote),1);render()}};$('finishBtn').onclick=()=>{stopAudio();UI.recordingBlob=null;UI.recordingUrl=null;$('uploadAudio').value='';$('audioAttachment').textContent='';$('recordStatus').textContent='';archiveCall();setScreen('pcr')};$('returnCall').onclick=()=>setScreen('live');$('copyPCR').onclick=async()=>{try{await navigator.clipboard.writeText(makePCR());flash($('copyPCR'),T().copied)}catch(e){const v=document.createElement('textarea');v.value=makePCR();document.body.appendChild(v);v.select();document.execCommand('copy');v.remove();flash($('copyPCR'),T().copied)}};$('downloadPCR').onclick=()=>downloadFile(new Blob(['\ufeff',historySummaryHe(privacyHistoryItem({id:Date.now(),savedAt:localTime(),profile:patient(),readings:UI.readingList,als:UI.alsaTime,stroke:strokeState}))],{type:'text/plain;charset=utf-8'}),'EMS_Clinical_Summary.txt');$('clearCurrentPCR').onclick=()=>{if(confirm(UI.lang==='he'?'לנקות את פרטי האירוע הזמניים? ניתן להעתיק את הטיוטה לפני הניקוי.':'Clear the temporary call and full draft? Copy the draft to the authorized system first if needed.'))resetCall();};translate();
+Object.assign(en,{prep55:'Prepare Whisper · first download',retry55:'Transcribe clip after model is ready',info55:'Fictional tests only. First use downloads the model. Speech goes into draft notes. Check the text before saving.'});
+Object.assign(he,{prep55:'הכן מודל תמלול · הורדה ראשונית',retry55:'תמלל קטע לאחר טעינת המודל',info55:'בדיקה מדומה בלבד. בשימוש ראשון יורד מודל. בדוק את טיוטת ההערות לפני שמירה.'});
+Object.assign(en,{liveVoice:'Recording · 5.5 demo',manualVoice:'Type or paste a transcript',extractVoice:'Find suggestions',reviewHint:'Temporary audio clears on next recording or Finish. Confirm individual findings after checking the words and time. Tap a suggestion to fill a field, then verify time and save readings. Use digits. Save reviewed notes before Finish. Local speech only.',record:'Audio only (no transcription)'});
+Object.assign(he,{liveVoice:'הקלטה · הדגמה 5.5',manualVoice:'הקלד או הדבק תמלול',extractVoice:'מצא הצעות',reviewHint:'השמע זמני ונמחק בהקלטה הבאה או בסיום. אשר כל ממצא לאחר בדיקת הטקסט והשעה. הקש על הצעה, בדוק את השעה ושמור מדדים. השתמש בספרות. שמור הערות לאחר בדיקה לפני סיום. תמלול מקומי בלבד.',record:'הקלטה בלבד ללא תמלול'});
+$('newCallBtn').onclick=newCall;$('historyBtn').onclick=openHistory;$('historyBack').onclick=()=>setScreen(UI.screen);$('legacyClean').onclick=migrateLegacyHistory;$('historyList').onclick=e=>{const v=e.target.closest('[data-view-history]'),d=e.target.closest('[data-delete-history]');if(v)showHistoryPcr(Number(v.dataset.viewHistory));if(d&&confirm(UI.lang==='he'?'למחוק רשומה זו?':'Delete saved call?')){historyItems.splice(Number(d.dataset.deleteHistory),1);storeHistory();renderHistory();}};$('uploadAudio').onchange=e=>{const f=e.target.files?.[0];if(f){file55=f;UI.recordingBlob=f;$('audioAttachment').textContent=T().uploadHelp+' '+f.name;render();}};$('btnEN').onclick=()=>{UI.lang='en';translate()};$('btnHE').onclick=()=>{UI.lang='he';translate()};document.querySelectorAll('#sexSelect button').forEach(b=>b.onclick=()=>{UI.sex=b.dataset.val;document.querySelectorAll('#sexSelect button').forEach(x=>x.classList.toggle('selected',x===b));$('pregnancyRow').classList.toggle('hide',UI.sex!=='female');if(UI.sex!=='female')$('pregnant').checked=false;render()});$('startBtn').onclick=()=>{callStarted=true;setScreen('live')};$('editPatient').onclick=()=>setScreen('profile');$('backProfile').onclick=()=>setScreen('profile');$('nextActionBtn').onclick=()=>{UI.deteriorated=false;UI.step=Math.min(UI.step+1,4);render()};$('worseBtn').onclick=()=>{UI.deteriorated=true;UI.alsaTime='';render()};$('contactedALS').onclick=()=>{UI.alsaTime=localTime();render()};$('vitalsToggle').onclick=()=>{let panel=$('vitalsPanel');panel.classList.toggle('hide');const expanded=!panel.classList.contains('hide');$('vitalsToggle').setAttribute('aria-expanded',String(expanded));$('vitalsChevron').textContent=expanded?'⌃':'⌄'};$('vitalsToggle').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('vitalsToggle').click()}};['spo','pulse','sys','dia','rr','glucose','patientAge','ageUnit','complaint','consciousness','clinicalConcern','pregnant'].forEach(id=>$(id).addEventListener('input',render));$('saveVitals').onclick=saveVitals;$('saveNoteBtn').onclick=addNote;$('dictateBtn').onclick=startDictation;$('recordBtn').disabled=true;$('downloadAudio').onclick=null;$('downloadAudio').disabled=true;$('notesLog').onclick=e=>{let b=e.target.closest('[data-remove-note]');if(b){UI.noteList.splice(Number(b.dataset.removeNote),1);render()}};$('finishBtn').onclick=()=>{stopAudio();UI.recordingBlob=null;UI.recordingUrl=null;$('uploadAudio').value='';$('audioAttachment').textContent='';$('recordStatus').textContent='';archiveCall();setScreen('pcr')};$('returnCall').onclick=()=>setScreen('live');$('copyPCR').onclick=async()=>{try{await navigator.clipboard.writeText(makePCR());flash($('copyPCR'),T().copied)}catch(e){const v=document.createElement('textarea');v.value=makePCR();document.body.appendChild(v);v.select();document.execCommand('copy');v.remove();flash($('copyPCR'),T().copied)}};$('downloadPCR').onclick=()=>downloadFile(new Blob(['\ufeff',historySummaryHe(privacyHistoryItem({id:Date.now(),savedAt:localTime(),profile:patient(),readings:UI.readingList,als:UI.alsaTime,stroke:strokeState}))],{type:'text/plain;charset=utf-8'}),'EMS_Clinical_Summary.txt');$('clearCurrentPCR').onclick=()=>{if(confirm(UI.lang==='he'?'לנקות את פרטי האירוע הזמניים? ניתן להעתיק את הטיוטה לפני הניקוי.':'Clear the temporary call and full draft? Copy the draft to the authorized system first if needed.'))resetCall();};translate();
 
 
 // Version 4 + contextual observation guides; no change to workflow, saved calls, or timer logic.
