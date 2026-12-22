@@ -42,13 +42,22 @@
 .stroke-reminder{background:#fff3e4;border:1px solid #edcd9d;color:#754615;border-radius:10px;padding:10px;font-size:13px;font-weight:650;margin-bottom:12px}.stroke-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:12px 0}.stroke-nav button{min-width:0;min-height:65px;border:1px solid #cbd9e5;border-radius:10px;background:#f6f8fa;color:var(--ink);padding:6px 2px;font-weight:850;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.stroke-nav b{font-size:23px;line-height:1}.stroke-nav span{font-size:11px;line-height:1.1;font-weight:650}.stroke-nav button[aria-current="step"]{outline:3px solid #19314e;outline-offset:1px}.stroke-nav .normal,.stroke-choice.normal[aria-pressed="true"]{background:#e3f6eb;color:#145c3c;border-color:#69b78a}.stroke-nav .abnormal,.stroke-choice.abnormal[aria-pressed="true"]{background:#ffe6e8;color:#8e2534;border-color:#cd6874}.stroke-nav .unable,.stroke-choice.unable[aria-pressed="true"]{background:#fff2d1;color:#765212;border-color:#d1a951}
 .stroke-focus{border:1px solid #cddae6;border-radius:14px;padding:13px;background:#f8fafc}.stroke-focus h4{margin:0 0 5px;font-size:19px}.stroke-focus .stroke-prompt{font-size:19px;line-height:1.35;font-weight:750;margin:4px 0 12px}.stroke-choices{display:grid;gap:8px}.stroke-choice{min-height:50px;border-radius:10px;border:1px solid #c7d4df;background:#fff;color:var(--ink);font-size:16px;font-weight:750;padding:10px;text-align:start}.stroke-choice[aria-pressed="true"]{background:#e5edf6;border-color:#53779f}.stroke-choice:focus-visible,.stroke-nav button:focus-visible,.stroke-panel button:focus-visible{outline:3px solid #1b67b0;outline-offset:2px}.stroke-sub{margin:12px 0 5px;font-weight:750}.stroke-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.stroke-row>.btn{flex:1;min-height:48px;white-space:normal}.stroke-status{margin:9px 0 0;font-size:12px;color:#52677c}.stroke-essentials{display:grid;gap:8px;margin:12px 0}.stroke-essential{border:1px solid #dce5ed;border-radius:10px;background:#fff;padding:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:start;min-height:52px;width:100%;color:var(--ink)}.stroke-essential strong{display:block;font-size:13px}.stroke-essential span{font-size:12px;color:#586b7d}.stroke-essential .missing{color:#9a5610;font-weight:750}.stroke-panel .stroke-input{width:100%;min-height:48px;border:1px solid #cbd9e5;border-radius:9px;padding:10px;background:#fff;color:var(--ink);font-size:16px;min-width:0}.stroke-panel label{display:block;margin:9px 0 4px;font-size:13px;font-weight:700}.stroke-panel .stroke-log{border-top:1px solid #dce5ef;margin-top:10px;padding-top:8px}.stroke-panel .stroke-log summary{padding:10px 0;font-weight:750;cursor:pointer}.stroke-panel .stroke-log p{margin:6px 0;font-size:13px}.stroke-panel .stroke-change{background:#ffe9eb;color:#842733;font-size:13px;font-weight:700;padding:10px;border:1px solid #e7a7af;border-radius:9px;margin:10px 0}.stroke-panel .stroke-time-block{margin:11px 0 0;padding:10px;background:white;border:1px solid #dbe5ee;border-radius:10px}.stroke-panel .stroke-time-block h5{font-size:15px;margin:0 0 6px}.stroke-panel .stroke-inline-error{font-size:13px;color:#a12030;font-weight:700;margin:6px 0}.stroke-panel .stroke-link{background:transparent;color:#284c73;border:0;font-weight:650;padding:10px;min-height:48px;text-align:start}.stroke-panel [dir="ltr"]{unicode-bidi:isolate}.stroke-panel .stroke-foot{font-size:11px;line-height:1.4;color:#607185;margin-top:8px}.stroke-panel .stroke-note{margin:8px 0;font-size:12px;color:#5f7081}.stroke-panel .stroke-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stroke-panel .stroke-detail-grid button{font-size:14px}.stroke-panel [hidden]{display:none!important}
 </style>
-<style>.reviewVoice{border-top:1px solid #ddd;margin-top:12px;overflow-wrap:anywhere}.reviewVoice button{min-height:48px;background:#e5eff9;color:#123557;border:1px solid #a3bdd5;border-radius:10px;padding:8px;margin:4px;font-weight:700}</style></head>
+<style>.reviewVoice{border-top:1px solid #ddd;margin-top:12px;overflow-wrap:anywhere}.reviewVoice button{min-height:48px;background:#e5eff9;color:#123557;border:1px solid #a3bdd5;border-radius:10px;padding:8px;margin:4px;font-weight:700}</style><style>
+#model56{font-size:12px;color:#4a6074;margin-bottom:12px;line-height:1.5}
+#quick56{display:flex;gap:6px;position:sticky;top:0;z-index:15;background:white;padding:6px 0}
+#quick56 button{flex:1;background:#142940;color:white;min-height:49px;padding:7px;font-size:14px;border:0;border-radius:12px;font-weight:bold}
+.fold56{margin:8px 0;min-width:0}.fold56>summary,#state56{border:1px solid #dae3ec;background:#f6f9fc;border-radius:12px;padding:14px;font-weight:bold;cursor:pointer;text-align:start;width:100%;line-height:1.4}
+.fold56:has(> .hide){display:none}
+dialog{width:min(94vw,460px);max-height:88dvh;padding:13px;border:0;border-radius:18px;margin:auto;background:white}dialog::backdrop{background:#07182fb0}
+dialog>.btn{margin-bottom:8px}.preview56::placeholder{color:#a45000;opacity:1}input.preview56{border:2px dashed #ce791c!important}
+#find56 button{margin:4px 0}#help56{font-size:14px;line-height:1.5;margin:8px 0}
+</style></head>
 <body>
 <div class="outer">
-  <div class="mast"><div class="brand"><div class="brandmark">+</div><div><div class="brand-name">FIELD RESPONSE <span style="color:#f37b35">/</span> מענה בשטח</div><div class="brand-sub">Bilingual EMS field guidance concept</div></div></div><div class="top-tag">INTERACTIVE PROTOTYPE · VERSION 5.5.1 · VOICE DEMO</div></div>
+  <div class="mast"><div class="brand"><div class="brandmark">+</div><div><div class="brand-name">FIELD RESPONSE <span style="color:#f37b35">/</span> מענה בשטח</div><div class="brand-sub">Bilingual EMS field guidance concept</div></div></div><div class="top-tag">INTERACTIVE PROTOTYPE · VERSION 5.6 · VOICE DEMO</div></div>
   <div class="layout"><main class="phone-shell">
     <header class="apphead"><div class="apphead-line"><div class="app-title"><span aria-hidden="true">✚</span><span id="appName">EMS Field Assistant</span></div><div class="language" aria-label="Language selector"><button id="btnEN" class="selected" type="button">EN</button><button id="btnHE" type="button">עברית</button></div></div><div style="display:flex;gap:8px;padding:10px 16px;flex-wrap:wrap"><button class="btn light tiny" id="newCallBtn" type="button">＋ New Call</button><button class="btn light tiny" id="historyBtn" type="button">☷ Call History</button></div><div class="appsub" data-i18n="tagline">One next step. Clearer decisions. Easier documentation.</div><div class="demo-ribbon" data-i18n="disclaimer">CONCEPT DEMO ONLY · Historical 2019 protocol reference. Not validated or approved for real patient care.</div></header>
-    <div class="appbody">
+    <div class="appbody"><div id="model56"></div>
       <div class="progress" aria-label="Workflow"><div class="p"><div class="line active" id="progProfile"></div><span data-i18n="profileShort">Patient</span></div><div class="p"><div class="line" id="progLive"></div><span data-i18n="liveShort">Live call</span></div><div class="p"><div class="line" id="progPcr"></div><span>PCR</span></div></div>
       <section id="screenHistory" class="hide"><h2 id="historyHeading">Call History</h2><p id="historySafety" class="note">Saved on this browser only. Audio isn't saved to call history; download recordings before starting a new case. Avoid patient identifiers.</p><div id="legacyHistory" class="context-note hide"><p id="legacyNotice"></p><button id="legacyClean" class="btn light full" type="button">Clean old history</button></div><div id="historyList" class="saved-list"></div><button type="button" class="btn light full spaced" id="historyBack">← Back</button></section><section id="screenProfile">
         <div class="section-eyebrow" data-i18n="phaseOne">STEP 01 / PATIENT</div><h1 class="section-title" data-i18n="profileTitle">Patient profile</h1><p class="section-desc" data-i18n="profileDesc">A few details help tailor the prompts. Unknown is always acceptable.</p>
@@ -67,14 +76,17 @@
       <section id="screenLive" class="hide">
         <div class="info-card patient-strip"><div><div class="patient-primary" id="patientSummary"></div><div class="patient-minor" id="complaintSummary"></div></div><button type="button" class="btn light tiny" id="editPatient" data-i18n="edit">Edit</button></div>
         <div id="priorityPanel" class="priority-panel review" aria-live="polite"><div class="priority-head" id="priorityTitle"></div><p id="priorityReason"></p></div>
-        <div id="alsAlert" class="alert hide" role="alert"><h3><span>⚠</span> <span data-i18n="alsRequest">REQUEST ALS / CONTACT DISPATCH</span></h3><p id="alsReason"></p><button type="button" id="contactedALS" class="btn full" data-i18n="markALS">Mark dispatch contacted</button><div id="alsContactTime" class="note" style="text-align:start"></div></div>
+        <div id="quick56"><button id="als56"></button><button id="next56"></button></div>
+<dialog id="alsDlg" aria-labelledby="als56"><button class="btn light full" id="closeA"></button></dialog>
+<dialog id="nextDlg" aria-labelledby="next56"><button class="btn light full" id="closeN"></button></dialog>
+<button id="state56" aria-live="polite"></button><div id="alsAlert" class="alert hide" role="alert"><h3><span>⚠</span> <span data-i18n="alsRequest">REQUEST ALS / CONTACT DISPATCH</span></h3><p id="alsReason"></p><button type="button" id="contactedALS" class="btn full" data-i18n="markALS">Mark dispatch contacted</button><div id="alsContactTime" class="note" style="text-align:start"></div></div>
         <section class="timerbox" id="liveSpeech"><h3 data-i18n="liveVoice">Live transcription</h3><label class="check"><input type="checkbox" id="recordConsent"/><span data-i18n="recordConsent">I have the required authorization to make an incident recording. No unnecessary patient identifiers will be recorded.</span></label>
 <div class="timerdesc" data-i18n="info55">Fictional tests only · First use downloads Whisper. Review all speech and numbers.</div><button class="btn light full" id="prepare55" data-i18n="prep55">Prepare offline model</button><div id="status55" style="overflow-wrap:anywhere" role="status"></div><button class="btn light full" id="retry55" data-i18n="retry55">Transcribe clip</button><audio id="clip54" controls hidden controlslist="nodownload" style="width:100%"></audio>
 <button class="btn dark full spaced" id="listen" type="button"></button><div role="status" id="speechStatus"></div>
 <p class="timerdesc" data-i18n="reviewHint"></p><details><summary data-i18n="manualVoice"></summary><textarea autocomplete="off" dir="auto" style="width:100%" id="speechText"></textarea><button class="btn light full" id="reviewSpeech" data-i18n="extractVoice"></button></details><div dir="auto" id="lastWords" style="white-space:pre-wrap;overflow-wrap:anywhere"></div><div id="speechQueue"></div></section>
 <div class="action"><div class="action-tag" data-i18n="nextAction">NEXT ACTION</div><h2 id="currentAction"></h2><p class="steptext" id="stepCounter"></p><button type="button" id="nextActionBtn" class="btn full"><span data-i18n="doneNext">Done · Next step</span> <span>→</span></button><button type="button" id="worseBtn" class="btn smallaction full"><span>⚠</span><span data-i18n="patientWorse">Patient worse</span></button></div>
         <section id="strokePanel" class="stroke-panel hide" aria-label="BE-FAST"></section><div id="assessmentGuide" class="assessment-guide hide" aria-live="polite"></div><div class="collapse" id="vitalsToggle" role="button" tabindex="0" aria-expanded="true"><div><strong data-i18n="vitalsTitle">＋ Vital signs (optional)</strong><div><small data-i18n="vitalsSubtitle">Save repeated readings with timestamps</small></div></div><span id="vitalsChevron">⌃</span></div>
-        <div id="vitalsPanel" class="vitals"><div class="grid2">
+        <div id="vitalsPanel" class="vitals"><div id="help56"></div><div id="find56"></div><div class="grid2">
           <div class="vital-card" id="statusSpo"><label for="spo">SpO₂ <small class="unit">%</small></label><input type="number" id="spo" min="0" max="100" inputmode="decimal"><div id="hintspo"></div><div class="status" id="statusLabelSpo"></div></div>
           <div class="vital-card" id="statusPulse"><label for="pulse" data-i18n="pulse">Pulse / min</label><input type="number" id="pulse" inputmode="decimal"><div id="hintpulse"></div><div class="status" id="statusLabelPulse"></div></div>
           <div class="vital-card" id="statusSys"><label for="sys" data-i18n="bpSys">BP systolic</label><input type="number" id="sys" inputmode="decimal"><div id="hintbp"></div><div class="status" id="statusLabelSys"></div></div>
@@ -233,7 +245,9 @@ function statusWidget(container,label,k,value,p){const s=calc(k,value,p),r=demoR
 function renderVitals(){const p=patient(),v=values();[['statusSpo','statusLabelSpo','spo'],['statusPulse','statusLabelPulse','pulse'],['statusSys','statusLabelSys','sys'],['statusDia','statusLabelDia','dia'],['statusRR','statusLabelRR','rr'],['statusGlucose','statusLabelGlucose','glucose']].forEach(([a,b,k])=>statusWidget(a,b,k,v[k],p));let extra=p.pregnant&&p.sex==='female'?T().pregnancyNote:'';$('rangeNotice').textContent=(isChild(p)?T().rangeChild:ageYears(p)===null?T().rangeUnknown:T().rangeAdult)+' '+extra+' '+T().contextNote;const ts=trends();$('trendNotice').textContent=ts.length?ts.map(k=>T()[k]).join(' · '):T().trendStable;const n=UI.readingList;$('savedReadings').innerHTML=n.length?`<b style="font-size:12px">${T().recorded} · ${n.length}</b>`+n.slice().reverse().map(x=>`<div class="saved-entry"><div><b>${escapeHTML(x.t)}</b><small>SpO₂ ${escapeHTML(x.spo||'—')}% · BP ${escapeHTML(x.sys||'—')}/${escapeHTML(x.dia||'—')} · HR ${escapeHTML(x.pulse||'—')} · RR ${escapeHTML(x.rr||'—')} · GLU ${escapeHTML(x.glucose||'—')}</small></div></div>`).join(''):`<div class="note">${T().noRecords}</div>`;}
 function escapeHTML(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function render(){if(UI.screen==='profile')return;const p=patient();$('patientSummary').textContent=`${p.age||T().ageMissing} ${p.age? p.ageUnit==='months'?T().months:T().years:''} · ${T().sexSummary[p.sex]}`;$('complaintSummary').textContent=T().langComplaint[['chest','breathing','stroke','allergy','unresponsive','trauma','seizure','diabetic','syncope','infection','obstetric','other'].indexOf(p.complaint)];const u=urgency();$('priorityPanel').className='priority-panel '+u.level;$('priorityTitle').textContent=u.level==='high'?'⚠ '+T().priorityCritical:u.level==='urgent'?'! '+T().priorityUrgent:u.level==='unassessed'?'? '+T().priorityUnassessed:'✓ '+T().priorityReview;$('priorityReason').textContent=u.reason+' · '+T().noDiagnosis;const reason=requiredALS();$('alsAlert').classList.toggle('hide',!reason);$('alsReason').textContent=reason+' '+T().reasonDisclaimer;$('contactedALS').textContent=UI.alsaTime?T().alsMarked:T().markALS;$('alsContactTime').textContent=UI.alsaTime?UI.alsaTime:'';const steps=[T().startSafe,p.complaint==='unresponsive'?T().unresponsivePrompt:T().assessABC,p.complaint==='stroke'?T().strokePrompt:p.complaint==='allergy'?T().allergyPrompt:p.complaint==='trauma'?T().traumaPrompt:p.complaint==='seizure'?T().unresponsivePrompt:p.complaint==='breathing'?T().assessABC:T().takeVitals,T().askHistory,T().reassess];$('currentAction').textContent=UI.deteriorated?T().deteriorating:steps[UI.step];$('stepCounter').textContent=`${UI.step+1} / ${steps.length}`;$('nextActionBtn').disabled=UI.step>=steps.length-1;$('notesLog').innerHTML=UI.noteList.map((n,i)=>`<div class="saved-entry"><div><b>${escapeHTML(n.t)}</b><small>${escapeHTML(n.text)}</small></div><button class="btn tiny secondary" type="button" data-remove-note="${i}">×</button></div>`).join('');$('recordBtn').textContent=UI.mediaRecorder?.state==='recording'?T().stopRecord:T().record;$('downloadAudio').classList.add('hide');renderVitals();if(UI.screen==='pcr')renderPCR();}
-function saveVitals(){const vals=values();if(Object.values(vals).every(v=>!String(v).trim()))return;if(Object.entries(vals).some(([k,v])=>v!==''&&(!Number.isFinite(Number(v))||Number(v)<0))){$('rangeNotice').textContent=T().invalid;return;}if((vals.sys.trim()&&vals.dia.trim()&&Number(vals.dia)>=Number(vals.sys))||Number(vals.spo)>100||Number(vals.dia)>250||Number(vals.sys)>300||Number(vals.pulse)>300||Number(vals.rr)>100){$('rangeNotice').textContent=T().invalid;return;}const t=$('vitalTime').value.trim()||localTime();UI.readingList.push({t,...vals});$('vitalTime').value='';render();flash($('saveVitals'),T().savedMessage);}
+function saveVitals(){const vals=values();if(Object.values(vals).every(v=>!String(v).trim()))return;if(Object.entries(vals).some(([k,v])=>v!==''&&(!Number.isFinite(Number(v))||Number(v)<0))){$('rangeNotice').textContent=T().invalid;return;}if((vals.sys.trim()&&vals.dia.trim()&&Number(vals.dia)>=Number(vals.sys))||Number(vals.spo)>100||Number(vals.dia)>250||Number(vals.sys)>300||Number(vals.pulse)>300||Number(vals.rr)>100){$('rangeNotice').textContent=T().invalid;return;}const prev=UI.readingList.at(-1);
+ if(prev&&Object.keys(vals).some(k=>vals[k]&&prev[k]===vals[k])&&!confirm(sayUI('Some values match the previous set. Verify that every displayed value was measured again. Save this set?','חלק מהערכים זהים למדידה הקודמת. ודא שכל המדדים המוצגים נמדדו שוב. לשמור?')))return;
+ const t=$('vitalTime').value.trim()||localTime();UI.readingList.push({t,...vals});$('vitalTime').value='';render();flash($('saveVitals'),T().savedMessage);}
 function flash(b,s){let old=b.textContent;b.textContent=s;setTimeout(()=>{if(document.body.contains(b))b.textContent=old},1400);}
 function addNote(){const note=$('clinicalNote').value.trim();if(!note)return;UI.noteList.push({t:localTime(),text:note});$('clinicalNote').value='';render();flash($('saveNoteBtn'),T().noteSaved);}
 function makePCR(){const p=patient(),complaintHe=he.langComplaint[['chest','breathing','stroke','allergy','unresponsive','trauma','seizure','diabetic','syncope','infection','obstetric','other'].indexOf(p.complaint)],sexHe={male:'זכר',female:'נקבה',unknown:'לא ידוע'}[p.sex],consciousHe={alert:'בהכרה / מדבר',altered:'שינוי במצב ההכרה',unresponsive:'חוסר הכרה',unknown:'לא נבדק'}[p.loc];const out=['טיוטת דוח אירוע — הדגמת אפליקציה בלבד','',`פרטי קריאה: ${complaintHe}.`,`מטופל: ${sexHe}, גיל ${p.age?p.age+' '+(p.ageUnit==='months'?'חודשים':'שנים'):'לא ידוע'}.`,`מצב הכרה שתועד בפרטי הקריאה: ${consciousHe}.`];if(p.dispatch)out.push(`לפי דיווח המוקד: ${p.dispatch}`);if(UI.alsaTime)out.push(`על פי סימון הכונן: בוצעה פנייה למוקד לצורך ALS בשעה ${UI.alsaTime}.`);if(UI.readingList.length){out.push('','מדדים שנשמרו:');UI.readingList.forEach(r=>{const m=[];if(r.spo)m.push('סטורציה '+r.spo+'%');if(r.pulse)m.push('דופק '+r.pulse);if(r.sys||r.dia)m.push('לחץ דם '+(r.sys||'?')+'/'+(r.dia||'?'));if(r.rr)m.push('נשימות '+r.rr);if(r.glucose)m.push('סוכר '+r.glucose+' מ״ג/ד״ל');out.push(`${r.t}: ${m.join(' | ')}`);});}if(UI.noteList.length){out.push('','הערות שהוזנו במהלך האירוע:');UI.noteList.forEach(n=>out.push(`${n.t}: ${n.text}`));}out.push(...strokeReportHe());out.push('','חובה לאמת ולהשלים: ממצאי בדיקה, טיפולים שבוצעו בפועל, מידע רפואי רלוונטי, גורם שקיבל את המטופל, אופן סיום וזמני אירוע.','', 'המסמך נוצר מנתונים שהוזנו ולא נשלח למערכת איחוד הצלה.');return out.join('\n');}
@@ -248,13 +262,13 @@ function extractSpeech(input){
  const found=[];
  function add(k,v,label){found.push({k,v,label})}
  for(const part of s.split(/[,;\n]|\.(?!\d)/)){
- if(/\?|\b(no|not|denies|previous|earlier|yesterday|maybe|if|check|baseline|was|correction|corrected|repeat|target|history of)\b|(?:^| )(?:אין|לא|ללא|אולי|היה|הייתה|אתמול|קודם|לבדוק|תיקון|שולל|האם)(?: |$)/u.test(part))continue;
+ if(/\?|\b(no|not|denies|denied|without|negative|possible|resolved|rule out|previous|earlier|yesterday|maybe|if|check|baseline|was|correction|corrected|repeat|target|history of)\b|(?:^| )(?:אין|לא|ללא|שוללת|נשלל|חלף|אולי|היה|הייתה|אתמול|קודם|לבדוק|תיקון|שולל|האם)(?: |$)/u.test(part))continue;
  const patterns=[
- ['bp',/(?:blood pressure|\bbp|לחץ דם|ל["״]?ד)\s*(?:is|של|:|=)?\s*(\d{2,3})\s*(?:\/|over|על)\s*(\d{1,3})(?![\d.])/gu,'BP'],
- ['pulse',/(?:\b(?:pulse|heart rate|hr)|דופק)\s*(?:is|של|:|=)?\s*(\d{1,3})(?![\d.])/gu,'HR'],
- ['spo',/(?:\b(?:spo2|spo₂|sat|sats|saturation|oxygen saturation)|סטורציה|סיטורציה)\s*(?:is|של|:|=)?\s*(\d{1,3})(?![\d.])/gu,'SpO₂'],
- ['rr',/(?:\b(?:respirations|respiratory rate|rr)|קצב נשימות|נשימות)\s*(?:is|של|:|=)?\s*(\d{1,3})(?![\d.])/gu,'RR'],
- ['glucose',/(?:\b(?:glucose|sugar|bgl)|סוכר)\s*(?:is|של|:|=)?\s*(\d{1,4})(?![\d.])/gu,sayUI('Glucose mg/dL','סוכר מ״ג/ד״ל')],
+ ['bp',/(?:blood pressure|\bbp|לחץ דם|ל["״]?ד)\s*(?:(?:is|of|של|הוא|היא)\s*)?[:=]?\s*(\d{2,3})\s*(?:\/|over|על)\s*(\d{1,3})(?![\d.])/gu,'BP'],
+ ['pulse',/(?:\b(?:pulse rate|pulse|heart rate|hr)|דופק)\s*(?:(?:is|of|של|הוא|היא)\s*)?[:=]?\s*(\d{1,3})(?![\d.])/gu,'HR'],
+ ['spo',/(?:\b(?:spo2|spo₂|sat|sats|oxygen level|saturation|oxygen saturation)|סטורציה|סיטורציה|ריווי חמצן)\s*(?:(?:is|of|של|הוא|היא)\s*)?[:=]?\s*(\d{1,3})(?![\d.])/gu,'SpO₂'],
+ ['rr',/(?:\b(?:breaths per minute|breathing rate|respirations|respiratory rate|rr)|קצב נשימות|נשימות)\s*(?:(?:is|of|של|הוא|היא)\s*)?[:=]?\s*(\d{1,3})(?![\d.])/gu,'RR'],
+ ['glucose',/(?:\b(?:glucose|sugar|bgl|blood sugar|blood glucose)|סוכר)\s*(?:(?:is|of|של|הוא|היא)\s*)?[:=]?\s*(\d{1,4})(?![\d.])/gu,sayUI('Glucose mg/dL','סוכר מ״ג/ד״ל')],
  ['age',/(?:\bage(?:d)?|גיל|בן|בת)\s*:?\s*(\d{1,3})(?![\d.])|\b(\d{1,3}) year[s]? old/gu,sayUI('Age in years','גיל בשנים')]];
  for(const [k,re,label] of patterns){
  if(k==='age'&&/months?|weeks?|days?|חודש|שבוע|ימים/.test(s)||k==='glucose'&&/mmol|מילימול/.test(s))continue;
@@ -262,6 +276,14 @@ function extractSpeech(input){
  else if(n>0&&n<=(k==='age'?125:historyVitalBounds[k]))add(k,String(n),label)}
  }
  for(const [k,v,re,en,he] of [
+ ['symD','סחרחורת',/\b(?:dizzy|dizziness)\b|סחרחורת/,'Dizziness','סחרחורת'],
+ ['symN','בחילה',/\bnause(?:a|ous)\b|בחיל(?:ה|ות)/,'Nausea','בחילה'],
+ ['symV','הקאות',/\bvomit(?:ing|ed)?\b|הקאות|מקיא/,'Vomiting','הקאות'],
+ ['symH','כאב ראש',/\bheadache\b|כאב ראש|כאבי ראש/,'Headache','כאב ראש'],
+ ['symA','כאב בטן',/abdominal pain|stomach pain|כאבי בטן|כאב בטן/,'Abdominal pain','כאב בטן'],
+ ['symW','חולשה כללית',/general(?:ized)? weakness|חולשה כללית/,'General weakness','חולשה כללית'],
+ ['symP','חיוורון',/\bpallor\b|\bpale\b|חיוור/,'Pallor','חיוורון'],
+ ['symC','הזעה',/\bsweating\b|diaphoretic|הזעה|מזיע/,'Sweating','הזעה'],
  ['sex','female',/\bfemale\b|אישה|אשה|מטופלת/,'Female','נקבה'],['sex','male',/\bmale\b|גבר|מטופל(?!ת)/,'Male','זכר'],
  ['loc','alert',/\balert\b|בהכרה מלאה/,'Alert','בהכרה מלאה'],['loc','unresponsive',/\bunresponsive\b|מחוסר הכרה/,'Unresponsive','חסר הכרה'],['loc','altered',/\bconfused\b|מבולבל/,'Confused','מבולבל'],
  ['complaint','chest',/chest pain|כאבים? בחזה|כאב בחזה/,'Chest pain','כאב בחזה'],['complaint','stroke',/suspected stroke|חשד לשבץ/,'Suspected stroke','חשד לשבץ'],['complaint','breathing',/shortness of breath|קוצר נשימה/,'Breathing difficulty','קוצר נשימה'],
@@ -271,7 +293,7 @@ function extractSpeech(input){
  }
  return found.filter(x=>found.filter(y=>y.k===x.k).length===1);
 }
-function drawSpeech(){hints55();
+function drawSpeech(){hints55();sync56();
  $('listen').textContent=capture?sayUI('■ Stop recording','■ עצור הקלטה'):sayUI('🎙 Start recording','🎙 התחל הקלטה');
  $('listen').style.background=capture?'#ac2738':'#15263d';
 
@@ -281,6 +303,9 @@ function queueSpeech(raw){const text=raw.trim();if(!text)return;$('lastWords').t
 function applySpeech(p,i){
  const x=p.fields[i];if(!x)return;
  const {k,v}=x;
+ if(k.startsWith('sym')){
+ UI.noteList.push({t:localTime(),text:'ממצא שאושר מתמלול: '+v});p.fields.splice(i,1);render();drawSpeech();return
+ }
  if(['bp','pulse','rr','spo','glucose'].includes(k)){
  const data=k==='bp'?Object.fromEntries(['sys','dia'].map((key,j)=>[key,v.split('/')[j]])):{[k]:v};
  
@@ -302,21 +327,21 @@ function applySpeech(p,i){
 }
 $('speechQueue').onclick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;const p=pending.find(a=>a.id===Number(d.apply||d.notevoice||d.dropvoice));if(!p)return;
  if(d.apply)return applySpeech(p,+d.n);
- if(d.notevoice){$('clinicalNote').focus();return}
+ if(d.notevoice){$('clinicalNote').closest('details').open=true;$('clinicalNote').focus();return}
  pending=pending.filter(a=>a!==p);drawSpeech()};
-let worker55,ready55=false,busy55=false,backlog55=[],file55=null,loading55=false;
+let verified56=false,worker55,ready55=false,busy55=false,backlog55=[],file55=null,loading55=false;
 function status55(en,he){$('status55').textContent=sayUI(en,he)}
 let watchdog,queuedClip=false,received55=false,processed55=false;
 function watch55(w){clearTimeout(watchdog);watchdog=setTimeout(()=>{if(w===worker55)failed55('timeout')},180000)}
 function failed55(reason='worker'){
  clearTimeout(watchdog);queuedClip=false;
  worker55?.terminate();worker55=null;ready55=busy55=loading55=false;backlog55=[];
- status55('Local model failed. Check internet and device memory. Retry with Prepare. '+reason,'טעינת המודל נכשלה. בדוק חיבור וזיכרון ונסה שוב.')
+ status55('Local model failed. Check internet and device memory. Use Retry Whisper. '+reason,'טעינת המודל נכשלה. בדוק חיבור וזיכרון ונסה שוב.')
 }
 function prepare55(){
  if(worker55)return;
  try{
- status55('Downloading local speech model…','מוריד מודל תמלול מקומי…');
+ status55('Checking and loading Whisper…','בודק וטוען מודל…');
  const w=worker55=new Worker('./speech-worker.js',{type:'module'});
  w.onerror=()=>{if(w===worker55)failed55()};
  w.onmessage=({data})=>{
@@ -324,13 +349,14 @@ function prepare55(){
  if(data.progress){watch55(w);status55('Loading '+data.progress,'טוען '+data.progress);return}
  clearTimeout(watchdog);
  if(data.error)return failed55(data.error);
- if(data.ready){ready55=true;status55('Model ready','המודל מוכן');if(queuedClip){queuedClip=false;$('retry55').onclick()}else if(backlog55.length)pump55();return}
+ if(data.ready){verified56=!!data.current;if(data.version)try{localStorage.setItem('emsModel56',JSON.stringify(data.version))}catch{}ready55=true;status55('Model ready','המודל מוכן');if(queuedClip){queuedClip=false;$('retry55').onclick()}else if(backlog55.length)pump55();return}
  busy55=false;processed55=true;
  if(data.generation===audioGeneration&&$('recordConsent').checked&&data.text.trim()){received55=true;queueSpeech(data.text)}
  pump55()
  }
  watch55(w);
- w.postMessage({init:true});
+ let last;try{last=JSON.parse(localStorage.getItem('emsModel56'))}catch{}
+ w.postMessage({init:true,last});
  }catch{failed55()}
 }
 function pump55(){
@@ -445,11 +471,11 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSpeech(
 for(const key of ['btnEN','btnHE'])$(key).addEventListener('click',drawSpeech);
 drawSpeech();
 
-Object.assign(en,{prep55:'Prepare Whisper · first download',retry55:'Transcribe clip',info55:'Fictional tests only. First use downloads the model. Speech goes into draft notes. Check the text before saving.'});
-Object.assign(he,{prep55:'הכן מודל תמלול · הורדה ראשונית',retry55:'תמלל הקלטה',info55:'בדיקה מדומה בלבד. בשימוש ראשון יורד מודל. בדוק את טיוטת ההערות לפני שמירה.'});
-Object.assign(en,{liveVoice:'Recording · 5.5.1 demo',manualVoice:'Type or paste a transcript',extractVoice:'Find suggestions',reviewHint:'Temporary audio clears on next recording or Finish. Confirm individual findings after checking the words and time. Tap a suggestion to fill a field, then verify time and save readings. Use digits. Save reviewed notes before Finish. Local speech only.',record:'Audio only (no transcription)'});
-Object.assign(he,{liveVoice:'הקלטה · הדגמה 5.5.1',manualVoice:'הקלד או הדבק תמלול',extractVoice:'מצא הצעות',reviewHint:'השמע זמני ונמחק בהקלטה הבאה או בסיום. אשר כל ממצא לאחר בדיקת הטקסט והשעה. הקש על הצעה, בדוק את השעה ושמור מדדים. השתמש בספרות. שמור הערות לאחר בדיקה לפני סיום. תמלול מקומי בלבד.',record:'הקלטה בלבד ללא תמלול'});
-$('newCallBtn').onclick=newCall;$('historyBtn').onclick=openHistory;$('historyBack').onclick=()=>setScreen(UI.screen);$('legacyClean').onclick=migrateLegacyHistory;$('historyList').onclick=e=>{const v=e.target.closest('[data-view-history]'),d=e.target.closest('[data-delete-history]');if(v)showHistoryPcr(Number(v.dataset.viewHistory));if(d&&confirm(UI.lang==='he'?'למחוק רשומה זו?':'Delete saved call?')){historyItems.splice(Number(d.dataset.deleteHistory),1);storeHistory();renderHistory();}};$('uploadAudio').onchange=e=>{const f=e.target.files?.[0];if(f){file55=f;UI.recordingBlob=f;$('audioAttachment').textContent=T().uploadHelp+' '+f.name;render();}};$('btnEN').onclick=()=>{UI.lang='en';translate()};$('btnHE').onclick=()=>{UI.lang='he';translate()};document.querySelectorAll('#sexSelect button').forEach(b=>b.onclick=()=>{UI.sex=b.dataset.val;document.querySelectorAll('#sexSelect button').forEach(x=>x.classList.toggle('selected',x===b));$('pregnancyRow').classList.toggle('hide',UI.sex!=='female');if(UI.sex!=='female')$('pregnant').checked=false;render()});$('startBtn').onclick=()=>{callStarted=true;setScreen('live')};$('editPatient').onclick=()=>setScreen('profile');$('backProfile').onclick=()=>setScreen('profile');$('nextActionBtn').onclick=()=>{UI.deteriorated=false;UI.step=Math.min(UI.step+1,4);render()};$('worseBtn').onclick=()=>{UI.deteriorated=true;UI.alsaTime='';render()};$('contactedALS').onclick=()=>{UI.alsaTime=localTime();render()};$('vitalsToggle').onclick=()=>{let panel=$('vitalsPanel');panel.classList.toggle('hide');const expanded=!panel.classList.contains('hide');$('vitalsToggle').setAttribute('aria-expanded',String(expanded));$('vitalsChevron').textContent=expanded?'⌃':'⌄'};$('vitalsToggle').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('vitalsToggle').click()}};['spo','pulse','sys','dia','rr','glucose','patientAge','ageUnit','complaint','consciousness','clinicalConcern','pregnant'].forEach(id=>$(id).addEventListener('input',render));$('saveVitals').onclick=saveVitals;$('saveNoteBtn').onclick=addNote;$('dictateBtn').onclick=startDictation;$('recordBtn').disabled=true;$('downloadAudio').onclick=null;$('downloadAudio').disabled=true;$('notesLog').onclick=e=>{let b=e.target.closest('[data-remove-note]');if(b){UI.noteList.splice(Number(b.dataset.removeNote),1);render()}};$('finishBtn').onclick=()=>{stopAudio();UI.recordingBlob=null;UI.recordingUrl=null;$('uploadAudio').value='';$('audioAttachment').textContent='';$('recordStatus').textContent='';archiveCall();setScreen('pcr')};$('returnCall').onclick=()=>setScreen('live');$('copyPCR').onclick=async()=>{try{await navigator.clipboard.writeText(makePCR());flash($('copyPCR'),T().copied)}catch(e){const v=document.createElement('textarea');v.value=makePCR();document.body.appendChild(v);v.select();document.execCommand('copy');v.remove();flash($('copyPCR'),T().copied)}};$('downloadPCR').onclick=()=>downloadFile(new Blob(['\ufeff',historySummaryHe(privacyHistoryItem({id:Date.now(),savedAt:localTime(),profile:patient(),readings:UI.readingList,als:UI.alsaTime,stroke:strokeState}))],{type:'text/plain;charset=utf-8'}),'EMS_Clinical_Summary.txt');$('clearCurrentPCR').onclick=()=>{if(confirm(UI.lang==='he'?'לנקות את פרטי האירוע הזמניים? ניתן להעתיק את הטיוטה לפני הניקוי.':'Clear the temporary call and full draft? Copy the draft to the authorized system first if needed.'))resetCall();};translate();
+Object.assign(en,{prep55:'Retry Whisper',retry55:'Transcribe clip',info55:'Fictional tests only. First use downloads the model. Speech goes into draft notes. Check the text before saving.'});
+Object.assign(he,{prep55:'נסה שוב',retry55:'תמלל הקלטה',info55:'בדיקה מדומה בלבד. בשימוש ראשון יורד מודל. בדוק את טיוטת ההערות לפני שמירה.'});
+Object.assign(en,{liveVoice:'Recording · 5.6 demo',manualVoice:'Type or paste a transcript',extractVoice:'Find suggestions',reviewHint:'Temporary audio clears on next recording or Finish. Confirm individual findings after checking the words and time. Tap a suggestion to fill a field, then verify time and save readings. Use digits. Save reviewed notes before Finish. Local speech only.',record:'Audio only (no transcription)'});
+Object.assign(he,{liveVoice:'הקלטה · הדגמה 5.6',manualVoice:'הקלד או הדבק תמלול',extractVoice:'מצא הצעות',reviewHint:'השמע זמני ונמחק בהקלטה הבאה או בסיום. אשר כל ממצא לאחר בדיקת הטקסט והשעה. הקש על הצעה, בדוק את השעה ושמור מדדים. השתמש בספרות. שמור הערות לאחר בדיקה לפני סיום. תמלול מקומי בלבד.',record:'הקלטה בלבד ללא תמלול'});
+$('newCallBtn').onclick=newCall;$('historyBtn').onclick=openHistory;$('historyBack').onclick=()=>setScreen(UI.screen);$('legacyClean').onclick=migrateLegacyHistory;$('historyList').onclick=e=>{const v=e.target.closest('[data-view-history]'),d=e.target.closest('[data-delete-history]');if(v)showHistoryPcr(Number(v.dataset.viewHistory));if(d&&confirm(UI.lang==='he'?'למחוק רשומה זו?':'Delete saved call?')){historyItems.splice(Number(d.dataset.deleteHistory),1);storeHistory();renderHistory();}};$('uploadAudio').onchange=e=>{const f=e.target.files?.[0];if(f){file55=f;UI.recordingBlob=f;$('audioAttachment').textContent=T().uploadHelp+' '+f.name;render();}};$('btnEN').onclick=()=>{UI.lang='en';translate()};$('btnHE').onclick=()=>{UI.lang='he';translate()};document.querySelectorAll('#sexSelect button').forEach(b=>b.onclick=()=>{UI.sex=b.dataset.val;document.querySelectorAll('#sexSelect button').forEach(x=>x.classList.toggle('selected',x===b));$('pregnancyRow').classList.toggle('hide',UI.sex!=='female');if(UI.sex!=='female')$('pregnant').checked=false;render()});$('startBtn').onclick=()=>{callStarted=true;setScreen('live')};$('editPatient').onclick=()=>setScreen('profile');$('backProfile').onclick=()=>setScreen('profile');$('nextActionBtn').onclick=()=>{UI.deteriorated=false;UI.step=Math.min(UI.step+1,4);render()};$('worseBtn').onclick=()=>{UI.deteriorated=true;UI.alsaTime='';render()};$('contactedALS').onclick=()=>{UI.alsaTime=localTime();render()};$('vitalsToggle').onclick=()=>{let panel=$('vitalsPanel');panel.classList.toggle('hide');const expanded=!panel.classList.contains('hide');$('vitalsToggle').setAttribute('aria-expanded',String(expanded));$('vitalsChevron').textContent=expanded?'⌃':'⌄'};$('vitalsToggle').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('vitalsToggle').click()}};['spo','pulse','sys','dia','rr','glucose','patientAge','ageUnit','complaint','consciousness','clinicalConcern','pregnant'].forEach(id=>$(id).addEventListener('input',()=>render()));$('saveVitals').onclick=saveVitals;$('saveNoteBtn').onclick=addNote;$('dictateBtn').onclick=startDictation;$('recordBtn').disabled=true;$('downloadAudio').onclick=null;$('downloadAudio').disabled=true;$('notesLog').onclick=e=>{let b=e.target.closest('[data-remove-note]');if(b){UI.noteList.splice(Number(b.dataset.removeNote),1);render()}};$('finishBtn').onclick=()=>{stopAudio();UI.recordingBlob=null;UI.recordingUrl=null;$('uploadAudio').value='';$('audioAttachment').textContent='';$('recordStatus').textContent='';archiveCall();setScreen('pcr')};$('returnCall').onclick=()=>setScreen('live');$('copyPCR').onclick=async()=>{try{await navigator.clipboard.writeText(makePCR());flash($('copyPCR'),T().copied)}catch(e){const v=document.createElement('textarea');v.value=makePCR();document.body.appendChild(v);v.select();document.execCommand('copy');v.remove();flash($('copyPCR'),T().copied)}};$('downloadPCR').onclick=()=>downloadFile(new Blob(['\ufeff',historySummaryHe(privacyHistoryItem({id:Date.now(),savedAt:localTime(),profile:patient(),readings:UI.readingList,als:UI.alsaTime,stroke:strokeState}))],{type:'text/plain;charset=utf-8'}),'EMS_Clinical_Summary.txt');$('clearCurrentPCR').onclick=()=>{if(confirm(UI.lang==='he'?'לנקות את פרטי האירוע הזמניים? ניתן להעתיק את הטיוטה לפני הניקוי.':'Clear the temporary call and full draft? Copy the draft to the authorized system first if needed.'))resetCall();};translate();
 
 
 // Version 4 + contextual observation guides; no change to workflow, saved calls, or timer logic.
@@ -533,8 +559,70 @@ $('countStart').onclick=()=>{if(timerState.countRunning){timerState.countRunning
 // Clear counters on New Call, but only if the user confirms the reset.
 const oldNewCall=newCall;newCall=function(){let before=UI.screen,wasCall=callStarted;oldNewCall();if(UI.screen==='profile'&&!callStarted){stopCpr(false);resetCount();}};$('newCallBtn').onclick=newCall;
 $('btnEN').addEventListener('click',timerTranslate);$('btnHE').addEventListener('click',timerTranslate);document.addEventListener('visibilitychange',()=>{if(document.hidden&&timerState.running)$('cprAlert').textContent=timerWords('Warning: screen backgrounded. Audio may be unreliable.','אזהרה: האפליקציה ברקע. הצלילים עלולים לא לפעול.');});timerTranslate();resetCount();
+function sync56(){
+ const list=pending.flatMap(p=>p.fields.map((x,i)=>({x,p,i})));
+ const numbers=list.filter(({x})=>['bp','spo','rr','pulse','glucose'].includes(x.k));
+ const vals=values(),last=UI.readingList.at(-1);
+ const dirty=$('vitalTime').value||Object.keys(vals).some(k=>vals[k]&&vals[k]!==last?.[k]);
+ for(const id of Object.keys(vals)){
+ const matches=numbers.filter(({x})=>x.k===(['sys','dia'].includes(id)?'bp':id));
+ const el=$(id),preview=matches.length===1&&!el.value;
+ el.placeholder=preview?matches[0].x.v.split('/')[id==='dia'?1:0]:'';
+ el.classList.toggle('preview56',preview)
+ }
+ const findings=list.filter(({x})=>!['bp','spo','rr','pulse','glucose','age','sex'].includes(x.k));
+ $('find56').innerHTML=findings.map(({x,p,i})=>'<button type="button" class="btn light full" data-apply="'+p.id+'" data-n="'+i+'">'+sayUI('Confirm · ','אישור · ')+escapeHTML(x.label)+' · '+escapeHTML(p.t)+'</button>').join('');
+ $('find56').onclick=$('speechQueue').onclick;
+ $('state56').textContent=[dirty?sayUI('Unsaved changes','שינויים שלא נשמרו'):'',numbers.length+sayUI(' vital suggestions',' הצעות למדדים'),findings.length+sayUI(' findings to check',' ממצאים לבדיקה'),UI.readingList.length+sayUI(' sets saved this call',' סטים נשמרו בקריאה')+(last?' · '+last.t:'')].filter(Boolean).join(' · ');
+ $('state56').style.color=dirty||numbers.length||findings.length?'#884000':'#146453';
+}
+if(typeof document.querySelector==='function'){
+ const folds=[];
+ function fold(el,a,b,open=false){
+ const d=document.createElement('details'),s=document.createElement('summary');
+ d.className='fold56';d.open=open;el.before(d);d.append(s,el);folds.push([s,a,b,el])
+ }
+ fold($('liveSpeech'),'Voice','הקלטה',true);
+ fold($('assessmentGuide'),'Assessment guide','מדריך בדיקה',true);
+ fold($('strokePanel'),'BE-FAST','BE-FAST',true);
+ fold($('fieldTimers'),'Timers','טיימרים');
+ fold(document.querySelector('.voice'),'Draft notes','טיוטת הערות');
+ fold(document.querySelector('.side'),'About this demo','על ההדגמה');
+ const info=()=>{try{return JSON.parse(localStorage.getItem('emsModel56'))}catch{return null}};
+ function refresh56(){
+ const v=info();
+ $('model56').textContent='v5.6 · 2026-12-22 · Whisper Tiny Q8 '+(v?.sha?.slice(0,7)||'')+' · '+sayUI('Model updated ','עדכון מודל ')+(v?.lastModified?.slice(0,10)||'—')+' · '+(ready55?sayUI('Ready','מוכן')+(verified56?'':sayUI(' (update unverified)',' (עדכון לא אומת)')):worker55?sayUI('Loading…','בטעינה…'):sayUI('Unavailable','לא זמין'));
+ $('prepare55').style.display=worker55?'none':'';
+ for(const [s,a,b,el] of folds)s.textContent=sayUI(a,b)+(el.id==='liveSpeech'&&capture?sayUI(' · ● Recording',' · ● מקליט'):'');
+ const reason=requiredALS();
+ $('alsAlert').classList.remove('hide');
+ if(!reason)$('alsReason').textContent=sayUI('Log contact only. This does not call dispatch.','תיעוד בלבד. אין חיוג למוקד.');
+ $('als56').textContent=(reason?'⚠ ':'')+sayUI('ALS / Dispatch','מוקד / ALS')+(UI.alsaTime?' ✓ '+UI.alsaTime:'');
+ $('als56').style.background=reason?'#ab2138':'#314760';
+ $('contactedALS').disabled=!!UI.alsaTime;
+ $('next56').textContent=sayUI('Next action','פעולה הבאה')+' '+$('stepCounter').textContent;
+ $('closeA').textContent=$('closeN').textContent=sayUI('Close ×','סגירה ×');
+ $('help56').textContent=sayUI('Orange numbers are drafts. Tap Use, check every field and time, then Save readings. Findings require confirmation.','מספרים בכתום הם הצעות בלבד. הקש להעברה, בדוק את כל המדדים והשעה ושמור. יש לאשר ממצאים.');
+ sync56()
+ }
+ $('alsDlg').append($('alsAlert'));$('nextDlg').append(document.querySelector('.action'));
+ for(const [btn,dlg,close] of [['als56','alsDlg','closeA'],['next56','nextDlg','closeN']]){
+ $(btn).onclick=()=>$(dlg).showModal();$(close).onclick=()=>$(dlg).close();
+ $(dlg).onclick=e=>{if(e.target===$(dlg))$(dlg).close()}
+ }
+ $('contactedALS').onclick=()=>{if(!UI.alsaTime)UI.alsaTime=localTime();render();$('alsDlg').close()};
+ $('worseBtn').onclick=()=>{UI.deteriorated=true;render();$('nextDlg').close()};
+ $('state56').onclick=()=>{if($('vitalsPanel').classList.contains('hide'))$('vitalsToggle').click();$('vitalsToggle').scrollIntoView({block:'center'})};
+ const old=render;render=function(){old();refresh56()};
+ $('vitalTime').addEventListener('input',sync56);
+ new MutationObserver(refresh56).observe($('status55'),{childList:true});
+ new MutationObserver(refresh56).observe($('listen'),{childList:true});
+ new MutationObserver(refresh56).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ window.addEventListener('online',()=>{if(!worker55&&!capture)prepare55()});
+ prepare55();refresh56()
+}
 
 })();
 </script>
-<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}</script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{}));}</script>
 </body></html>
